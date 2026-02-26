@@ -10,7 +10,7 @@ export const HomeView = () => {
                 </p>
                 <div className="flex justify-center gap-4">
                     <a href="/tutorials" className="bg-white text-blue-700 px-8 py-3 rounded-full font-bold hover:bg-blue-50 transition-colors shadow-lg">
-                        Empezar a Aprender
+                        Salesforce Gang
                     </a>
                     <a href="/projects" className="border-2 border-white/30 hover:border-white px-8 py-3 rounded-full font-bold transition-colors">
                         Ver Proyectos
